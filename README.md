@@ -1,10 +1,10 @@
 # Hi, I'm Sofonias Dawit 👋
 
-**Full Stack Web Developer**
+**Full Stack Developer**
 
 ## About Me
 
-I'm a Full Stack Web Developer who enjoys building
+I'm a Full Stack Developer who enjoys building
 web applications, from the frontend to the backend
 and deployment.
 
